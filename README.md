@@ -6,17 +6,6 @@ Vite, and the SMART on FHIR JavaScript client.
 > **Synthetic data only.** This is an educational demonstration, not a
 > clinical decision-support system. Do not use it with real patient data.
 
-## Submission links
-
-Replace these placeholders before submitting:
-
-- **Deployed application:** <REPLACE BEFORE SUBMISSION>
-- **Source repository:** <REPLACE BEFORE SUBMISSION>
-- **YouTube demonstration:** <REPLACE BEFORE SUBMISSION>
-
-The README is included in the source repository. The deployed application
-and recording should demonstrate the same version of the code.
-
 ## Launch instructions for reviewers
 
 ### Recommended: SMART Health IT EHR launch
