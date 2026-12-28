@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<meta name="referrer" content="no-referrer" />
+		<title>SMART Visit Pass</title>
+		<style>
+			* {
+				box-sizing: border-box;
+			}
+			body {
+				margin: 0;
+				background: #f1f4f2;
+				color: #1c2e31;
+				font:
+					15px/1.6 system-ui,
+					sans-serif;
+			}
+			main {
+				width: min(760px, calc(100% - 32px));
+				margin: 48px auto;
+				padding: 28px;
+				border: 1px solid #d5ded9;
+				background: white;
+			}
+			h1 {
+				color: #18383b;
+				font:
+					500 36px/1.1 Georgia,
+					serif;
+			}
+			.warning {
+				padding: 12px;
+				border-left: 4px solid #b86b43;
+				background: #f5e4d9;
+				color: #713c29;
+				font-size: 13px;
+			}
+			pre {
+				overflow: auto;
+				padding: 16px;
+				background: #f1f4f2;
+				font-size: 12px;
+				white-space: pre-wrap;
+				overflow-wrap: anywhere;
+			}
+		</style>
+	</head>
+	<body>
+		<main id="pass" aria-live="polite">
+			<p class="warning">
+				This is a demo snapshot. Confirm all details with the patient
+				and care team. It is not a complete clinical record or medical
+				advice.
+			</p>
+			<h1>Opening visit pass…</h1>
+		</main>
+		<script type="module" src="/src/pass.ts"></script>
+	</body>
+</html>
